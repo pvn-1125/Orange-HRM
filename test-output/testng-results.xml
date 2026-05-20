@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-11T10:10:03 IST" name="Suite" finished-at="2026-05-11T10:10:59 IST" duration-ms="55966">
+    <groups>
+    </groups>
+    <test started-at="2026-05-11T10:10:03 IST" name="Test" finished-at="2026-05-11T10:10:59 IST" duration-ms="55966">
+      <class name="mini_project.navigation_cmd">
+        <test-method signature="navigationCommands()[pri:0, instance:mini_project.navigation_cmd@14cd1699]" started-at="2026-05-11T10:10:03 IST" name="navigationCommands" finished-at="2026-05-11T10:10:59 IST" duration-ms="55883" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- navigationCommands -->
+      </class> <!-- mini_project.navigation_cmd -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
